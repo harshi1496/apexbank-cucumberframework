@@ -40,6 +40,9 @@ public class DashboardPage {
 	@FindBy(name="toggleBalanceVisibilityButton")
 	private WebElement toggleButton;
 	
+	@FindBy(linkText="Full Statement & Reports")
+	private WebElement btnStatementReports;
+	
 	private static double savingsBal;
 	private static double checkingBal;
 	private static double fdBal;
@@ -113,5 +116,10 @@ public class DashboardPage {
 	public WebElement getToggleButton() {
 		
 		return toggleButton;
+	}
+	
+	public WebElement getFullStatementReports() {
+		
+		return btnStatementReports;
 	}
 }
