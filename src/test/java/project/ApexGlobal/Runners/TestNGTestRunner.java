@@ -3,6 +3,7 @@ package project.ApexGlobal.Runners;
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
+@Listeners(ExtentListner.class)
 @CucumberOptions(
     // Path to your feature files
     features = "src/test/resources/project/ApexGlobal/Features/ToggleBalanceFunctionaity.feature",
