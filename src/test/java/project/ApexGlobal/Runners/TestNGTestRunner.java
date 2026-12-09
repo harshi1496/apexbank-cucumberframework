@@ -5,9 +5,10 @@ package project.ApexGlobal.Runners;
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
+
 @CucumberOptions(
     // Path to your feature files
-    features = "src/test/resources/project/ApexGlobal/Features/ToggleBalanceFunctionaity.feature",
+    features = "src/test/resources/project/ApexGlobal/Features/LoginFunctionality.feature",
     
     // Package where your step definition classes live
     glue = {"project.ApexGlobal.StepDefinitions","project.ApexGlobal.Hooks"},
