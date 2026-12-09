@@ -1,9 +1,6 @@
 package project.ApexGlobal.Hooks;
 
-import java.time.Duration;
-
 import org.openqa.selenium.WebDriver;
-
 
 import org.testng.annotations.Parameters;
 
@@ -22,13 +19,9 @@ public class BaseClass {
 	@Before	
 	public void hook(Scenario scenario) {
 		
-		String browser = ConfigReader.getProperty("browser");
+		String browser = ConfigReader.getBrowser();
 		WebDriver driver = WebDriverFactory.initializeBrowser(browser);				
 		DriverManager.setDriver(driver);
-		String baseUrl = ConfigReader.getProperty("URL");
-		DriverManager.getDriver().get(baseUrl);		
-		DriverManager.getDriver().manage().window().maximize();
-		DriverManager.getDriver().manage().timeouts().implicitlyWait(Duration.ofMillis(3000));
 	}
 	
 	

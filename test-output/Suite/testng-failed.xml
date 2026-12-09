@@ -9,7 +9,7 @@
       <class name="project.ApexGlobal.Runners.TestNGTestRunner">
         <methods>
           <include name="setUpClass"/>
-          <include name="runScenario" invocation-numbers="0"/>
+          <include name="runScenario" invocation-numbers="1 2"/>
           <include name="tearDownClass"/>
         </methods>
       </class> <!-- project.ApexGlobal.Runners.TestNGTestRunner -->

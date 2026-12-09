@@ -8,6 +8,7 @@ import org.testng.Assert;
 
 import project.ApexGlobal.Utilities.DriverManager;
 import project.ApexGlobal.Utilities.ExtentReportManager;
+import project.ApexGlobal.Utilities.Utilities;
 
 public class DashboardPage {
 
@@ -57,6 +58,7 @@ public class DashboardPage {
 	}
 	
 	public void verifyLoginSuccessfull() {
+		Utilities.waitForVisibilityOfElement(driver, 3, welcomeGreet);
 		Assert.assertTrue(welcomeGreet.getText().contains("Welcome back"), "Logged in successfully");
 	}
 	
