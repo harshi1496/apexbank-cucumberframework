@@ -6,3 +6,6 @@ test-output/
 
 # Temporary files
 *.tmp
+
+# Generated output
+bin_test/
