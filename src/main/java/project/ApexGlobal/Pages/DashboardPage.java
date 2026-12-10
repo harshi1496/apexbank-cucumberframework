@@ -53,6 +53,7 @@ public class DashboardPage {
 		
 		this.driver = DriverManager.getDriver();
 		PageFactory.initElements(driver, this);
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
 		if(savingsAccountBalance.isDisplayed() && savingsAccountBalance.getText()!=null) {
 			
 			savingsBal = Double.parseDouble(savingsAccountBalance.getText().replaceAll("[^\\d.]", ""));
