@@ -22,6 +22,8 @@ public class WebDriverFactory {
 					   coptions.addArguments("--disable-popup-blocking");
 					   coptions.addArguments("--disable-features=PasswordLeakDetection");
 				       coptions.addArguments("--disable-save-password-bubble");
+					   coptions.addArguments("--start-maximized");
+				       coptions.addArguments("--window-size=1920,1080");
 				 
 				       Map<String, Object> prefs = new HashMap<>();
 				       prefs.put("credentials_enable_service", false);
