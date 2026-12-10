@@ -62,6 +62,8 @@ public class DashboardPage {
 	}
 	
 	public void verifyLoginSuccessfull() {
+		System.out.println("Current URL: " + driver.getCurrentUrl());
+		System.out.println("Page title: " + driver.getTitle());
 		Utilities.waitForVisibilityOfElement(driver, 5, welcomeGreet);
 		Assert.assertTrue(welcomeGreet.getText().contains("Welcome back"), "Logged in successfully");
 	}
