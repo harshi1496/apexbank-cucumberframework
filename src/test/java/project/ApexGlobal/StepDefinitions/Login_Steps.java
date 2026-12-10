@@ -51,17 +51,17 @@ public class Login_Steps{
 		
 	}
 	
-	@When("the user enters invalid username and valid password")
-	public void enterCredentialsWithInvalidUsername() {
+	@When("the user enters invalid username {string} and valid password")
+	public void enterCredentialsWithInvalidUsername(String username) {
 
-		lp.getUsername().sendKeys(ConfigReader.getInvalidUsername());
+		lp.getUsername().sendKeys(username);
 		lp.getPassword().sendKeys(ConfigReader.getPassword());
 	}
 	
-	@When("the user enters valid username and invalid password")
-	public void enterCredentialsWithInvalidPassword() {
+	@When("the user enters valid username and invalid password {string}")
+	public void enterCredentialsWithInvalidPassword(String password) {
 
 		lp.getUsername().sendKeys(ConfigReader.getUsername());
-		lp.getPassword().sendKeys(ConfigReader.getInvalidPassword());
+		lp.getPassword().sendKeys(password);
 	}
 }

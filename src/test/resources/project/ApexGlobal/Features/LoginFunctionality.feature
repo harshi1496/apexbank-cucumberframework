@@ -7,14 +7,21 @@ Scenario: Verify login with valid credentials
 	Then the user should be logged in successfully
 
 
-Scenario: Verify login failure with invalid Username
+Scenario Outline: Verify login failure with invalid Username
 	Given the user is on the login Page
-	When the user enters invalid username and valid password
+	When the user enters invalid username "<Username>" and valid password
 	And  the user clicks login button
 	Then An error message should be displayed on login page
+Examples:
+|Username|
+|jbdfjh  |
 
-Scenario: Verify login failure with invalid Password
+Scenario Outline: Verify login failure with invalid Password
 	Given the user is on the login Page
-	When the user enters valid username and invalid password
+	When the user enters valid username and invalid password "<Password>"
 	And  the user clicks login button
 	Then An error message should be displayed on login page
+Examples:
+|Password|
+|kjdnfk  |
+	
