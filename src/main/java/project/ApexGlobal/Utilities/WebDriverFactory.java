@@ -24,6 +24,7 @@ public class WebDriverFactory {
 				       coptions.addArguments("--disable-save-password-bubble");
 					   coptions.addArguments("--start-maximized");
 				       coptions.addArguments("--window-size=1920,1080");
+					   coptions.addArguments("--headless=new");
 				 
 				       Map<String, Object> prefs = new HashMap<>();
 				       prefs.put("credentials_enable_service", false);
