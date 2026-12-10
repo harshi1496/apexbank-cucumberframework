@@ -50,7 +50,7 @@ public class DashboardPage {
 	
 	
 	public DashboardPage() {
-		
+		System.out.println("UPDATED DASHBOARD CONSTRUCTOR EXECUTED");
 		this.driver = DriverManager.getDriver();
 		PageFactory.initElements(driver, this);
 		// driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
