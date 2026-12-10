@@ -111,17 +111,5 @@ public class Utilities {
 		Alert alert = driver.switchTo().alert();
 		return alert.getText();
 	}
-	
-	public static void readExcel(String sheetName) throws IOException {
-		
-		FileInputStream fis = new FileInputStream(ConfigReader.getProperty("excelPath"));
-		XSSFWorkbook wb = new XSSFWorkbook(fis);
-		XSSFSheet sheet = wb.getSheet(sheetName);
-		int totalCell = sheet.getRow(0).getLastCellNum();
-		int rowCount = sheet.getLastRowNum()-sheet.getFirstRowNum();
-		for(int i=0;i<rowCount;i++) {
-			sheet.getRow(i).getCell(i);
-		}
-		
-	}
+
 }
