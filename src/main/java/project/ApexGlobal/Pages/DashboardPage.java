@@ -53,11 +53,11 @@ public class DashboardPage {
 		
 		this.driver = DriverManager.getDriver();
 		PageFactory.initElements(driver, this);
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		if(savingsAccountBalance.isDisplayed() && savingsAccountBalance.getText()!=null) {
+		// driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		// if(savingsAccountBalance.isDisplayed() && savingsAccountBalance.getText()!=null) {
 			
-			savingsBal = Double.parseDouble(savingsAccountBalance.getText().replaceAll("[^\\d.]", ""));
-		}
+		// 	savingsBal = Double.parseDouble(savingsAccountBalance.getText().replaceAll("[^\\d.]", ""));
+		// }
 		
 	}
 	
