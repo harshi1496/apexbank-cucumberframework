@@ -5,7 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Assert;
-
+import java.time.Duration;
 import project.ApexGlobal.Utilities.DriverManager;
 import project.ApexGlobal.Utilities.ExtentReportManager;
 import project.ApexGlobal.Utilities.Utilities;
