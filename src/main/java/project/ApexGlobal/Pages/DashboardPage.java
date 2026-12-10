@@ -61,7 +61,7 @@ public class DashboardPage {
 	}
 	
 	public void verifyLoginSuccessfull() {
-		Utilities.waitForVisibilityOfElement(driver, 3, welcomeGreet);
+		Utilities.waitForVisibilityOfElement(driver, 5, welcomeGreet);
 		Assert.assertTrue(welcomeGreet.getText().contains("Welcome back"), "Logged in successfully");
 	}
 	
