@@ -1,5 +1,8 @@
-<<<<<<< HEAD
-=======
-/bin_test/
->>>>>>> 70955d06f3f1108baf5a64a027a8a35b576b52c3
-/target/
+# Maven
+target/
+
+# TestNG reports
+test-output/
+
+# Temporary files
+*.tmp
